@@ -1,4 +1,7 @@
 ### Projects
+
+**Live demos · 在线演示**　[邮件实验 / A/B analysis](https://iwannaeatfood.github.io/iwannaeatfood/#email) · [指引检索 / Source finder](https://iwannaeatfood.github.io/iwannaeatfood/)
+
 AI / machine learning, product and project management. Each repository has its own README with the method, results and how to reproduce them.
 
 | Project | What it shows |
